@@ -1,0 +1,20 @@
+{
+  "snapshot_1": {
+    "a": {
+      "amount": 10
+    },
+    "b": {
+      "amount": 20
+    }
+  },
+  "snapshot_2": {
+    "a": {
+      "amount": 15
+    }
+  },
+  "stale_commit_rejected": true,
+  "versions": [
+    1,
+    2
+  ]
+}
